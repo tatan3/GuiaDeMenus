@@ -12,3 +12,7 @@ La comida carnívora, también conocida como dieta carnívora, se refiere a un r
 - Agua.
 - Gaseosa.
 - Jugos.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
