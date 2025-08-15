@@ -12,3 +12,7 @@ La gastronomía japonesa es rica y variada, destacándose por el uso de ingredie
 - Shochu.
 - Sake.
 - Vino.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
