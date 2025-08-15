@@ -7,3 +7,8 @@ La comida mediterránea, también conocida como dieta mediterránea, es un estil
 - **Paella**: Plato español con arroz, mariscos, carne y verduras, cocinado en una paellera.
 - **Gazpacho**: Sopa fría española a base de tomate, pepino, pimiento, cebolla y aceite de oliva. 
 - **Moussaka**: Plato griego con capas de berenjena, carne picada (cordero o ternera), tomate y salsa bechamel. 
+
+## Bebidas Recomendadas
+- Vinos.
+- Te.
+- Jugos.
