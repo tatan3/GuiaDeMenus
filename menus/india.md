@@ -12,3 +12,7 @@ La comida india se caracteriza por su uso extensivo de especias, sabores intenso
 - Lassi.
 - Chaas.
 - Sattu.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
