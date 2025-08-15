@@ -7,3 +7,8 @@ La gastronomía japonesa es rica y variada, destacándose por el uso de ingredie
 - **Sushi**: Con sus diferentes tipos como nigiri, maki y sashimi, es quizás el más reconocido
 - **Ramen**: Una sopa de fideos con diversos ingredientes y caldos, es otro plato muy popular y versátil
 - **Tempura**: Consiste en mariscos y verduras rebozados y fritos, servidos con salsas especiales
+
+## Bebidas Recomendadas
+- Shochu.
+- Sake.
+- Vino.
