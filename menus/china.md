@@ -12,3 +12,7 @@ La comida china se caracteriza por su diversidad regional, sus sabores equilibra
 - Te.
 - Jugos.
 - Baijiu.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
