@@ -12,3 +12,7 @@ La comida vegetariana es aquella que excluye la carne, el pescado y las aves de 
 - Avena.
 - Agua con gas.
 - Yougurt
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
