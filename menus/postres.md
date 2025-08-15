@@ -12,3 +12,7 @@ Es generalmente un plato dulce que se sirve al final de una comida, aunque tambi
 - Chocolate.
 - Yogurt.
 - Jugos.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
