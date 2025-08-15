@@ -12,3 +12,7 @@ La comida mediterránea, también conocida como dieta mediterránea, es un estil
 - Vinos.
 - Te.
 - Jugos.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
