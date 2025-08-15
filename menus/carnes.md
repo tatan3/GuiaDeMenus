@@ -7,3 +7,8 @@ La comida carnívora, también conocida como dieta carnívora, se refiere a un r
 - **Filete de costilla**: Apreciado por su marmoleado y contenido de grasa
 - **Carne molida**: Versátil y económica
 - **Muslos de pollo**: Mas ricos en grasa que la pechuga.
+
+## Bebidas Recomendadas
+- Agua.
+- Gaseosa.
+- Jugos.
